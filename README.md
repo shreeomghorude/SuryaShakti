@@ -1,5 +1,5 @@
 # Surya-Shakti ☀️  
-### AI-Powered Solar Monitoring & Energy Intelligence Platform
+### Surya-Shakti Solar Monitor
 
 Surya-Shakti  is a smart Android application designed for rooftop solar panel owners in India. The app combines **real-time solar monitoring**, **financial tracking**, and **Google Gemini AI-powered insights** to help users maximize energy savings and monitor their solar systems directly from their smartphones.
 
